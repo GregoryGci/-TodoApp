@@ -85,6 +85,9 @@
         }
       }
       .todo-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
         font-family: "Quicksand", sans-serif;
         color: #fff;
         padding: 10px;
@@ -109,11 +112,10 @@
       .completed {
         text-decoration: line-through;
         opacity: 0.6;
+        background-color: #494a4a;
       }
       .remove-button {
-        display: flex;
-        align-items:end;
-        padding: 11px 20px;
+        padding: 10px 8px;
         background-color: #5a6ea8;
         color: white;
         border: none;
